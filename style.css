@@ -125,7 +125,8 @@ nav a:hover {
     align-items: center;
     justify-content: center;
     text-align: center;
-    background: url('fundo.avif') center/cover no-repeat;
+    background: url('fundo.jpeg') center/cover no-repeat;
+
     color: #ffffff;
     padding-top: 80px;
 }
